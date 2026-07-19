@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Core"><UniqueIdentifier>{11111111-1111-1111-1111-111111111111}</UniqueIdentifier></Filter>
+    <Filter Include="ext"><UniqueIdentifier>{22222222-2222-2222-2222-222222222222}</UniqueIdentifier></Filter>
+    <Filter Include="ext\imgui"><UniqueIdentifier>{33333333-3333-3333-3333-333333333333}</UniqueIdentifier></Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Core\main.cpp"><Filter>Core</Filter></ClCompile>
+    <ClCompile Include="ext\imgui_impl_dx11.cpp"><Filter>ext</Filter></ClCompile>
+    <ClCompile Include="ext\imgui_impl_win32.cpp"><Filter>ext</Filter></ClCompile>
+    <ClCompile Include="ext\imgui\imgui.cpp"><Filter>ext\imgui</Filter></ClCompile>
+    <ClCompile Include="ext\imgui\imgui_draw.cpp"><Filter>ext\imgui</Filter></ClCompile>
+    <ClCompile Include="ext\imgui\imgui_widgets.cpp"><Filter>ext\imgui</Filter></ClCompile>
+    <ClCompile Include="ext\imgui\imgui_tables.cpp"><Filter>ext\imgui</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Core\sdk.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="Core\offsets.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="Core\scanner.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="Core\game.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="Core\renderer.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="Core\esp.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="Core\aimbot.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="Core\features.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="Core\menu.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="Core\config.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="Core\overlay.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="Core\bypass.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="Core\hwid_spoofer.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="Core\bone_ids.h"><Filter>Core</Filter></ClInclude>
+    <ClInclude Include="ext\imgui\imgui.h"><Filter>ext\imgui</Filter></ClInclude>
+    <ClInclude Include="ext\imgui\imgui_internal.h"><Filter>ext\imgui</Filter></ClInclude>
+    <ClInclude Include="ext\imgui_impl_dx11.h"><Filter>ext</Filter></ClInclude>
+    <ClInclude Include="ext\imgui_impl_win32.h"><Filter>ext</Filter></ClInclude>
+  </ItemGroup>
+</Project>
